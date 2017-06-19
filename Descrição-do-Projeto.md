@@ -1,0 +1,3 @@
+O ExpoAgro Brasil App é um aplicativo voltado para o público participante de Feiras Agropecuárias. Seu principal foco é ser um intermediador entre vendedor e comprador.
+
+Ao aumentar o raio de alcance das vendas serão abertas novas oportunidades de negócios que não vão depender apenas da proximidade física. O vendedor poderá oferecer seus produtos a clientes em outro estado, assim como os compradores poderão buscar produtos característicos de outras regiões do seu estado ou do Brasil. Compras e negociações poderão ser controladas a distância sem preocupações com o custo, já que o aplicativo irá auxiliar tanto vendedor quanto comprador a economizar tempo e dinheiro.
