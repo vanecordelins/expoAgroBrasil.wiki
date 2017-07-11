@@ -2,7 +2,7 @@ Ao longo do desenvolvimento do projeto teremos 5 (cinco) releases. Para cada uma
 
 
 1. [Release 1 - História de Usuário #146782393](https://drive.google.com/open?id=0BxdM55IIh4EGMEx4SjZJLU9vU00)
-2. Release 2
+2. [Release 2 - Histórias de Usuário #146785909, #146782313, #146782265, #146782131](https://drive.google.com/open?id=0BxdM55IIh4EGU1hpS2RhRUpHalU)
 3. Release 3
 4. Release 4
 5. Release 5
